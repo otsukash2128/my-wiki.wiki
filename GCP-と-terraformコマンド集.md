@@ -1,0 +1,41 @@
+Welcome to the my-wiki wiki!
+
+### Terraform 用サービスアカウントの作成
+`gcloud iam service-accounts create terraform \
+--display-name="terraform" \
+--project=${PROJECT}`
+
+### Terraform 用サービスアカウントに IAM ロールを付与
+```
+gcloud organizations add-iam-policy-binding ${ORGID} \
+--member="serviceAccount:terraform@${PROJECT}.iam.gserviceaccount.com" \
+--role="roles/storage.admin" && \
+
+gcloud organizations add-iam-policy-binding ${ORGID} \
+--member="serviceAccount:terraform@${PROJECT}.iam.gserviceaccount.com" \
+--role="roles/orgpolicy.policyAdmin" 
+```
+
+
+### Google Cloud での認証
+```
+gcloud auth application-default login
+```
+
+***
+
+### 初期化
+`Terraform has been successfully initialized!` と表示されれば成功
+```
+terraform init
+```
+
+### ドライラン
+```
+terraform plan
+```
+
+### 適用
+```
+terraform apply -auto-approve
+```
