@@ -27,6 +27,11 @@ gcloud auth application-default login
 gcloud compute networks vpc-access connectors list --project=carbide-calling-458108-u7 --region=asia-northeast1
 ```
 
+### VPC削除
+```
+gcloud compute networks vpc-access connectors delete [CONNECTOR_NAME] --region=asia-northeast1
+```
+
 ***
 
 ### 初期化
