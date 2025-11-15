@@ -39,3 +39,13 @@ terraform plan
 ```
 terraform apply -auto-approve
 ```
+
+### 作成したリソースの削除(確認)
+```
+terraform plan -destroy
+```
+
+### 作成したリソースの削除
+```
+terraform destroy -auto-approve
+```
