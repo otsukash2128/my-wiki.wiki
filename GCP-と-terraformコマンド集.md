@@ -22,6 +22,11 @@ gcloud organizations add-iam-policy-binding ${ORGID} \
 gcloud auth application-default login
 ```
 
+### サーバレスVPCアクセスの一覧
+```
+gcloud compute networks vpc-access connectors list --project=carbide-calling-458108-u7 --region=asia-northeast1
+```
+
 ***
 
 ### 初期化
