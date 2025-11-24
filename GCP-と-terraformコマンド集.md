@@ -16,6 +16,16 @@ gcloud organizations add-iam-policy-binding ${ORGID} \
 --role="roles/orgpolicy.policyAdmin" 
 ```
 
+### iamリスト一覧
+```
+gcloud iam service-accounts list
+```
+
+### iam権限確認
+```
+gcloud iam service-accounts get-iam-policy <サービスアカウント>
+```
+
 
 ### Google Cloud での認証
 ```
